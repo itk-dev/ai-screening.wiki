@@ -11,7 +11,7 @@
 | All projects are visible | 12-11-2024 | This will help users across the organization to see what AI screening projects are being worked on |
 | All projects have one owner | 12-11-2024 ||
 | Only project contributers kan work on a project | 12-11-2024 ||
-| Contributers are added to projects through an invite system | 12-11-2024 ||
+| Contributers are added to projects through an invite system | 12-11-2024 | This supports cooporation across the entire organization |
 | All contributers in a project can add new contributers | 12-11-2024 | This is done to avoid bottleneck situations |
 | All project contributers can remove other contributers from a project | 12-11-2024 | This is done to avoid bottleneck situations. This assumes a certain amount of trust within the project |
 
