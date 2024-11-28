@@ -1,6 +1,11 @@
 
 | Decision      | Decision date | Comments |
 | ------------- | ------------- | -------- |
+| Questions from the POC should be reused on the "Kan vi" track | 20-11-2024 |Decided by the work group|
+| Coordinate system should be used to show the calculated evalutaion on the "Kan vi" track | 20-11-2024 |Decided by the work group|
+| Questions in the form has the same weight | 20-11-2024 | Decided by the work group|
+| Each tool has the possiblitity to add an automatically calculated evaluation | 20-11-2024 |Decided by the work group|
+| Questions in the form is on the form: radio, checkbox or textarea | 20-11-2024 |Decided by the work group|
 | Projects consist of one or more tracks | 12-11-2024 ||
 | Each track consists of one or more tools | 12-11-2024 ||
 | Each tool is defined by a webform. Other types of tools might be added later | 12-11-2024 ||
