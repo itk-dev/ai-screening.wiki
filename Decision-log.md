@@ -1,6 +1,8 @@
 
 | Decision      | Decision date | Comments |
 | ------------- | ------------- | -------- |
+| Questions in each track should not be changed after go-live to ensure that you can compare the evaluations - if questions are changed a new evaluation is needed  | 20-11-2024 |Decided by the work group, based on the need to be able to compare projects and evaluations in the solution|
+| It is not possible to have different weights on a project track depending on the project | 20-11-2024 |Decided by the work group, based on the need to be able to compare projects and evaluations in the solution|
 | Questions from the POC should be reused on the "Kan vi" track | 20-11-2024 |Decided by the work group|
 | Coordinate system should be used to show the calculated evalutaion on the "Kan vi" track | 20-11-2024 |Decided by the work group|
 | Questions in the form has the same weight | 20-11-2024 | Decided by the work group|
